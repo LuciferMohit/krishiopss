@@ -1,0 +1,16 @@
+{
+  "name": "krishiops",
+  "version": "1.0.0",
+  "description": "Mobile-first web app to corporatize farming operations.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "directories": {
+    "doc": "docs"
+  }
+}
